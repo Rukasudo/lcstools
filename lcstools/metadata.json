@@ -1,0 +1,8 @@
+
+{
+  "name": "LCSTools - Conversores Online",
+  "description": "Uma plataforma moderna e rápida com ferramentas essenciais de conversão de texto, medidas, moedas e utilitários para o dia a dia.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
